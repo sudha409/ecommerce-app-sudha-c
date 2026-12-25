@@ -3,6 +3,6 @@ public class OrderService {
 
     private String orderId;
 
-    // add logic to fullfill all type of orders
+    // add logic to full fill all type of orders
 
 }
